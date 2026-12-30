@@ -2,7 +2,7 @@
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Burak Erdal projeleri</title>
-<meta name="claude:search" content="Burak Erdal'ın kişisel proje sayfası ve portfolyosu. Mauropolis ve Lexirun mobil oyunları, Ev Paneli akıllı ev uygulaması, iş otomasyonları ve ESUYS iş analizi çalışması ekran görüntüleriyle anlatılıyor. Üstte oyunun Balat sokağı sahnesi, altında her projenin kendi rengindeki bölümü var.">
+<meta name="claude:search" content="Burak Erdal'ın kişisel proje sayfası ve portfolyosu. Mauropolis ve Lexirun mobil oyunları, sayfada oynanabilen Burçin’in Macerası, Ev Paneli akıllı ev uygulaması, iş otomasyonları ve ESUYS iş analizi çalışması ekran görüntüleriyle anlatılıyor. Üstte oyunun Balat sokağı sahnesi, altında her projenin kendi rengindeki bölümü var.">
 <meta name="description" content="Burak Erdal: mobil oyunlar, akıllı ev paneli, veri analizi ve otomasyon projeleri.">
 <link rel="icon" href="img/simge.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Rubik:wght@600;700&display=swap">
@@ -30,7 +30,7 @@ a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 @media(max-width:700px){.who .in{grid-template-columns:minmax(0,1fr)}.pic{background-position:86% 100%}}
 </style>
 <header class="hero">
-<div class="pic"><nav aria-label="Bölümler"><a href="#mauropolis">Mauropolis</a><a href="#lexirun">Lexirun</a><a href="#ev-paneli">Ev Paneli</a><a href="#veri">Veri ve otomasyon</a><a href="#hakkimda">Hakkımda</a></nav></div>
+<div class="pic"><nav aria-label="Bölümler"><a href="#mauropolis">Mauropolis</a><a href="#lexirun">Lexirun</a><a href="#burcin">Burçin’in Macerası</a><a href="#ev-paneli">Ev Paneli</a><a href="#veri">Veri ve otomasyon</a><a href="#hakkimda">Hakkımda</a></nav></div>
 <div class="who"><div class="in"><h1>Burak Erdal</h1>
 <p>11 yıl satış yönettim, kararlarımı veriyle aldım. Şimdi mobil oyunlar, akıllı ev yazılımı ve iş otomasyonları geliştiriyorum.</p></div></div>
 </header>
@@ -86,6 +86,31 @@ figure{margin:0}figcaption{font-size:15px;margin-top:10px}
 </div></section>
 
 <style>
+.bur{background:#9ad7ff;color:#3a1c71}
+.bur .btn{background:#d6005c;color:#fff;border:0;font:700 17px "Nunito Sans",system-ui,sans-serif;cursor:pointer}
+.bur .btn.b2{background:#fff;color:#3a1c71}
+.play{position:relative;border-radius:18px;overflow:hidden;background:#c43a00;aspect-ratio:2.1}
+.play img{width:100%;height:100%;object-fit:cover}
+.play .btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:21px;min-height:60px;padding:10px 34px;border-radius:30px}
+.play iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.bur button:focus-visible{outline:3px solid #3a1c71;outline-offset:3px}
+@media(max-width:700px){.play{aspect-ratio:4/5}.play.on{aspect-ratio:auto;height:78vh;height:78svh}}
+</style>
+<section class="band bur" id="burcin"><div class="in">
+<div class="top"><div><p class="tag" style="color:#a80048">Kızım için yaptığım oyun, burada oynayabilirsin</p><h2>Burçin’in Macerası</h2></div>
+<p>Kızım Burçin için yaptığım 3D platform oyunu. Kahramanı pembe taçlı bir kız; lavların üzerinden atlıyor, şeker toplayıp kedileri besliyor ve yolun sonunda kafesteki minik kediyi kurtarıyor. Kedileri, unicorn’u ve uçan ejderhayı onun için ekledim.</p></div>
+<div class="play" id="oyun"><img src="img/burcin.jpg" alt="Oyundan bir görüntü: pembe taçlı kız, lavların arasındaki yolda şekerlere ve kedilere doğru koşuyor" loading="lazy"><button class="btn" id="oyna" type="button">Oyna</button></div>
+<div class="act"><button class="btn b2" id="kapat" type="button" hidden>Oyunu kapat</button><a class="btn b2" href="https://burakerdal-pro.github.io/burcin-oyunu-web/">Tam sayfada oyna</a></div>
+<div class="pts">
+<div><h3>Bilgisayarda</h3><p>Oklar ya da WASD ile yürü, Boşluk ile zıpla, E ile kediyi sev ve besle.</p></div>
+<div><h3>Telefonda</h3><p>Soldaki yuvarlakla yürü, sağdaki Zıpla ve Sev düğmelerini kullan.</p></div>
+<div><h3>Amaç</h3><p>Şeker topla, kedileri besle. Kafesi açmak için sona en az 3 şekerle ulaş.</p></div>
+<div><h3>Sürprizler</h3><p>Unicorn’a dokununca daha yükseğe zıplıyorsun. Ejderhanın yanında E’ye ya da Sev’e bas, uç!</p></div></div>
+<p class="tech"><b>Araçlar:</b> JavaScript, Three.js. Kurulum gerektirmez, tarayıcıda çalışır. İlk sürümü Python ile yaptım.</p>
+</div></section>
+
+<style>
 .ev{background:var(--night);color:#f2f3f7}
 .dev{display:grid;grid-template-columns:1.55fr 1fr;gap:24px;align-items:end}
 .tab{background:#2b2e39;padding:14px;border-radius:26px}.tab img{border-radius:14px}
@@ -138,4 +163,12 @@ footer{background:var(--ink);color:#fff;padding:22px max(5vw,16px);font-size:15p
 <li><b>2007 - 2014</b><span>Fizik lisansı (İngilizce), İzmir Yüksek Teknoloji Enstitüsü</span></li></ol></div></section>
 </main>
 <footer>© 2026 Burak Erdal. Sayfadaki marka adları sahiplerine aittir.</footer>
+<script>
+{const kutu=document.getElementById('oyun'),ac=document.getElementById('oyna'),kap=document.getElementById('kapat');let f=null;
+ac.addEventListener('click',()=>{f=document.createElement('iframe');f.title='Burçin’in Macerası oyunu';f.src='/burcin-oyunu-web/';
+f.addEventListener('load',()=>{f.focus();try{const w=f.contentWindow;w.focus();w.addEventListener('keydown',e=>{if(/^(Arrow|Space)/.test(e.code))e.preventDefault()})}catch(_){}});
+kutu.append(f);kutu.classList.add('on');ac.hidden=true;ac.style.display='none';kap.hidden=false;kutu.scrollIntoView({block:'center'})});
+kap.style.display='none';ac.addEventListener('click',()=>{kap.style.display=''});
+kap.addEventListener('click',()=>{f?.remove();f=null;kutu.classList.remove('on');ac.hidden=false;ac.style.display='';kap.hidden=true;kap.style.display='none';ac.focus()})}
+</script>
 </body></html>
