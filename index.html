@@ -114,13 +114,19 @@ figure{margin:0}figcaption{font-size:15px;margin-top:10px}
 .ev{background:var(--night);color:#f2f3f7}
 .dev{display:grid;grid-template-columns:1.55fr 1fr;gap:24px;align-items:end}
 .tab{background:#2b2e39;padding:14px;border-radius:26px}.tab img{border-radius:14px}
-@media(max-width:700px){.dev{grid-template-columns:minmax(0,1fr)}}
+.oto{display:grid;grid-template-columns:1.55fr 1fr;gap:24px;align-items:center;margin-top:44px}
+.oto h3{font-size:26px;margin-bottom:12px}.kural{background:#2b2e39;border-radius:18px;padding:20px 24px}
+.kural b{color:#5fe0a8}.kural p+p{margin-top:8px}.kural p:last-child{border-top:1px solid #4a4e5e;padding-top:8px;font-weight:700}
+@media(max-width:700px){.dev,.oto{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band ev" id="ev-paneli"><div class="in">
 <div class="top"><div><p class="tag" style="color:#5fe0a8">Android akıllı ev uygulaması, evde her gün kullanılıyor</p><h2>Ev Paneli</h2></div>
-<p>Farklı markaların cihazları ayrı uygulamalar istiyordu. Duvardaki tableti, hepsini tek ekrandan yöneten bir panele dönüştürdüm. Bilgisayara ihtiyaç duymadan çalışıyor.</p></div>
+<p>Evimdeki her marka kendi uygulamasını ve kendi sunucusunu kullanıyor, cihazlar birbirinden habersiz çalışıyordu. Hepsini tek ekrandan yönetmek ve birbirine bağlamak için duvardaki tableti bir panele dönüştürdüm. Bilgisayara ihtiyaç duymadan çalışıyor.</p></div>
 <div class="dev"><figure><div class="tab"><img src="img/panel.jpg" alt="Ev Paneli ana ekranı: saat, hava, takvim ve cihaz kutuları"></div><figcaption>Ana ekran: saat, hava, takvim ve üç cihaz grubu</figcaption></figure>
 <figure><div class="tab"><img src="img/klima.jpg" alt="Klima kontrol ekranı"></div><figcaption>Klima ekranı: sıcaklık, mod ve fan hızı</figcaption></figure></div>
+<div class="oto"><div><h3>Farklı markalar arasında otomasyon</h3>
+<p>Xiaomi, Vestel ve Roborock'un kendi uygulamaları birbirinin cihazlarını yönetmiyor. Ev Paneli üçüne de bağlandığı için birinden gelen bilgiyle diğerini çalıştırabiliyor.</p></div>
+<div class="kural"><p><b>Örnek kural</b></p><p>Xiaomi nem ölçer %70'in üstünü gösterirse</p><p>Vestel klimayı nem alma modunda çalıştır</p></div></div>
 <div class="pts">
 <div><h3>Işık ve sensörler</h3><p>Lamba rengi ve parlaklığı, sıcaklık, nem, kapı ve hareket sensörleri, alarm.</p></div>
 <div><h3>Robot süpürge</h3><p>Harita üzerinden oda seçimi, odaya göre temizlik ayarı ve bakım uyarıları.</p></div>
